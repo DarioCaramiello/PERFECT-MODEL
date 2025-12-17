@@ -1,0 +1,9 @@
+argparse
+os
+rasterio
+numpy
+rasterio
+pyflwdir
+tqdm
+pypickle
+netCDF4==1.7.2
